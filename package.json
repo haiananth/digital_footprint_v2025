@@ -1,0 +1,18 @@
+{
+  "name": "new-ark-technologies-landing",
+  "version": "1.0.0",
+  "description": "Modern futuristic landing page for New Ark Technologies",
+  "main": "index.html",
+  "scripts": {
+    "dev": "live-server --port=3000",
+    "build": "echo 'Build completed'",
+    "start": "live-server --port=3000"
+  },
+  "keywords": ["landing-page", "new-ark-technologies", "futuristic", "ai"],
+  "author": "New Ark Technologies",
+  "license": "MIT",
+  "dependencies": {
+    "aos": "^2.3.4",
+    "gsap": "^3.12.2"
+  }
+}
